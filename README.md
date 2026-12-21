@@ -324,7 +324,7 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
 ---
 ## 📊 Estatísticas do GitHub
 
-<div align="center">
+<div align="left">
   <img 
     alt="Estatísticas do GitHub" 
     height="165" 
@@ -337,7 +337,7 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
     src="https://streak-stats.demolab.com?user=gustavoiltemberg&theme=radical&hide_border=false&locale=pt_BR" />
 </div>
 
-<div align="center">
+<div align="left">
   <img 
     alt="Linguagens mais usadas" 
     height="165" 
