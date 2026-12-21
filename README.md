@@ -327,12 +327,12 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
 <div align="left">
   <img 
     alt="Estatísticas do GitHub" 
-    height="165" 
+    height="170"
     style="margin: 4px;" 
     src="https://github-readme-stats-lyart-theta-45.vercel.app/api?username=gustavoiltemberg&show_icons=true&include_all_commits=true&count_private=true&theme=radical&v=18" />
   <img 
     alt="GitHub Streak" 
-    height="165" 
+    height="170" 
     style="margin: 4px;" 
     src="https://streak-stats.demolab.com?user=gustavoiltemberg&theme=radical&hide_border=false&locale=pt_BR" />
 </div>
