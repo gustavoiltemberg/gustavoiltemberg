@@ -184,6 +184,11 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
 <summary><b>📒 Artigos Completos Publicados em Periódicos</b></summary>
 <br>
 
+> **Vulnerabilidade programática na assistência pré-natal e sua associação com desfechos adversos da sífilis gestacional**<br/>
+[![CERTIFADO](https://img.shields.io/badge/Certificado-1E90FF?style=flat&logo=open-badges&logoColor=white)](https://revistas.faa.edu.br/SaberDigital/article/view/2049) 
+[![Publicado](https://img.shields.io/badge/Publicado-18--12--2026-1E90FF?style=flat&logo=google-calendar&logoColor=white)](#)
+[![DOI](https://img.shields.io/badge/DOI-1E90FF?style=flat&logo=doi&logoColor=white)](https://doi.org/10.24859/SaberDigital.2026v19n3.2049)
+
 > **Mortalidade em infecções da corrente sanguínea e por resistente aos carbapenêmicos: revisão sistemática e meta-análise de proporções**<br/>
 [![CERTIFADO](https://img.shields.io/badge/Certificado-1E90FF?style=flat&logo=open-badges&logoColor=white)](https://www.revistaft.com/ft/article/view/2179/6240) 
 [![Publicado](https://img.shields.io/badge/Publicado-07--09--2026-1E90FF?style=flat&logo=google-calendar&logoColor=white)](#)
