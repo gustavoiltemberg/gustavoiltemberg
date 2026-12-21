@@ -1,5 +1,5 @@
 # 🧑🏻‍💻[Gustavo Iltemberg Sousa Silva](https://scholar.google.com/citations?user=fKSgcE8AAAAJ)
-**`Programmer`** · **`Pesquisador`**
+**`Programmer`** · **`Researcher`**
 <div align="justify">
 <br/>
 Orcid iD: <a href="https://orcid.org/0009-0008-3894-2526">https://orcid.org/0009-0008-3894-2526</a>
