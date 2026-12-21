@@ -420,6 +420,13 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
   <!-- Pesquisa científica -->
   <img alt="Google Scholar" title="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
   <img alt="ORCID" title="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" />
+  <img alt="Lattes" title="Currículo Lattes" src="https://img.shields.io/badge/Lattes-0055A4?style=for-the-badge&logoColor=white" />
+  <img alt="ResearchGate" title="ResearchGate" src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" />
+  <img alt="SciELO" title="SciELO" src="https://img.shields.io/badge/SciELO-B31B1B?style=for-the-badge&logoColor=white" />
+  <img alt="PubMed" title="PubMed" src="https://img.shields.io/badge/PubMed-326599?style=for-the-badge&logo=pubmed&logoColor=white" />
+  <img alt="Latindex" title="Latindex" src="https://img.shields.io/badge/Latindex-007A33?style=for-the-badge&logoColor=white" />
+  <img alt="Scopus" title="Scopus" src="https://img.shields.io/badge/Scopus-FF6600?style=for-the-badge&logo=elsevier&logoColor=white" />
+  <img alt="Web of Science" title="Web of Science" src="https://img.shields.io/badge/Web%20of%20Science-005A9C?style=for-the-badge&logo=clarivate&logoColor=white" />
   <img alt="Zotero" title="Zotero" src="https://img.shields.io/badge/Zotero-CC2936?style=for-the-badge&logo=zotero&logoColor=white" />
   <img alt="Mendeley" title="Mendeley" src="https://img.shields.io/badge/Mendeley-9D1620?style=for-the-badge&logo=mendeley&logoColor=white" />
   <img alt="Overleaf" title="Overleaf" src="https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white" />
