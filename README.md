@@ -346,8 +346,8 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
 ---
 ## 🛠 Tecnologias e Ferramentas
 
-<div align="Left" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 900px; margin: 0 auto;">
-
+<div align="justify" style="text-align: justify; line-height: 2.4;">
+    
   <!-- Linguagens principais -->
   <img alt="Python" title="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img alt="R" title="R" src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
