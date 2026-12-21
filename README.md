@@ -22,6 +22,17 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
 </p>
 
 
+<a href="https://ollama.com/gustavoiltemberg" target="_blank">
+  <img 
+    align="left" 
+    alt="Ollama"
+    title="Ollama" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://ollama.com/public/ollama-nav.png"
+  />
+</a>
+
 <a href="https://www.facebook.com/profile.php?id=61582845433883" target="_blank">
   <img 
     align="left" 
