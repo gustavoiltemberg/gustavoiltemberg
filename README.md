@@ -335,7 +335,6 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
 
 </details>
 
-
 ---
 ## 📊 Estatísticas do GitHub
 
@@ -364,9 +363,6 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
     style="margin: 4px;" 
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gustavoiltemberg&theme=radical" />
 </div>
-
-<br clear="all" />
-
 
 ---
 ## 🛠 Tecnologias e Ferramentas
