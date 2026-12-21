@@ -327,15 +327,28 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
   <img 
     align="left" 
     alt="Estatísticas do GitHub" 
-    height="200" 
+    height="180" 
     style="padding-right: 10px;" 
     src="https://github-readme-stats-lyart-theta-45.vercel.app/api?username=gustavoiltemberg&show_icons=true&include_all_commits=true&count_private=true&theme=radical&v=18" />
 
 <img 
-      align="left" 
-      alt="Linguagens mais usadas" 
-      height="200" 
-      src="https://github-readme-stats-lyart-theta-45.vercel.app/api/top-langs/?username=gustavoiltemberg&layout=compact&langs_count=8&theme=radical&v=18" />
+    align="left" 
+    alt="GitHub Streak" 
+    height="180" 
+    style="margin-bottom: 10px;" 
+    src="https://streak-stats.demolab.com?user=gustavoiltemberg&theme=radical&hide_border=false&locale=pt_BR" />
+
+<img 
+    align="left" 
+    alt="Linguagens mais usadas" 
+    height="180" 
+    src="https://github-readme-stats-lyart-theta-45.vercel.app/api/top-langs/?username=gustavoiltemberg&layout=compact&langs_count=8&theme=radical&v=18" />
+
+<img 
+  alt="Resumo do Perfil" 
+  height="180" 
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gustavoiltemberg&theme=radical" />
+    
 </p>
 
 <br/>
