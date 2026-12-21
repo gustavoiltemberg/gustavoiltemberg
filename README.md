@@ -322,31 +322,31 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
 
 
 ---
-
 ## 📊 Estatísticas do GitHub
-
-<div align="center">
+<p>
   <img 
+    align="left" 
     alt="Estatísticas do GitHub" 
-    height="180" 
-    style="margin-right: 10px; margin-bottom: 10px;" 
+    height="200" 
+    style="padding-right: 10px;" 
     src="https://github-readme-stats-lyart-theta-45.vercel.app/api?username=gustavoiltemberg&show_icons=true&include_all_commits=true&count_private=true&theme=radical&v=18" />
 
-  <img 
-    alt="Linguagens mais usadas" 
-    height="180" 
-    style="margin-bottom: 10px;" 
-    src="https://github-readme-stats-lyart-theta-45.vercel.app/api/top-langs/?username=gustavoiltemberg&layout=compact&langs_count=8&theme=radical&v=18" />
-</div>
+<img 
+      align="left" 
+      alt="Linguagens mais usadas" 
+      height="200" 
+      src="https://github-readme-stats-lyart-theta-45.vercel.app/api/top-langs/?username=gustavoiltemberg&layout=compact&langs_count=8&theme=radical&v=18" />
+</p>
 
 <br/>
 <br/>
+<br clear="all" />
+
 
 ---
-
 ## 🛠 Tecnologias e Ferramentas
 
-<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 900px; margin: 0 auto;">
+<div align="Left" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 900px; margin: 0 auto;">
 
   <!-- Linguagens principais -->
   <img alt="Python" title="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -424,3 +424,5 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
   <img alt="Swift" title="Swift" src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" />
 
 </div>
+
+---
