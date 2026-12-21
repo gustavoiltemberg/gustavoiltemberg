@@ -291,6 +291,16 @@ Lattes iD: <a href="https://lattes.cnpq.br/7463875382997033">https://lattes.cnpq
 <summary><b>📄 Capítulos de Livros Publicados</b></summary>
 <br>
 
+> **Infecções respiratórias na gravidez e puerpério: impactos materno-fetais e o papel da vacinação pré-natal contra doença causada pelo coronavírus 2019, bronquiolite, influenza e coqueluche.**<br/>
+[![CERTIFADO](https://img.shields.io/badge/Certificado-1E90FF?style=flat&logo=open-badges&logoColor=white)](#) 
+[![Publicado](https://img.shields.io/badge/Publicado-26--08--2026-1E90FF?style=flat&logo=google-calendar&logoColor=white)](#)
+[![DOI](https://img.shields.io/badge/DOI-1E90FF?style=flat&logo=doi&logoColor=white)](https://doi.org/10.5281/zenodo.22103429)
+
+> **Doença causada pelo coronavírus 2019 em pediatria: manifestações clínicas, fatores de risco para gravidade e abordagem terapêutica.**<br/>
+[![CERTIFADO](https://img.shields.io/badge/Certificado-1E90FF?style=flat&logo=open-badges&logoColor=white)](#) 
+[![Publicado](https://img.shields.io/badge/Publicado-26--08--2026-1E90FF?style=flat&logo=google-calendar&logoColor=white)](#)
+[![DOI](https://img.shields.io/badge/DOI-1E90FF?style=flat&logo=doi&logoColor=white)](https://doi.org/10.5281/zenodo.22103550)
+
 > **Rotura Uterina em Obstetrícia: Fatores de Risco, Complicações e a Necessidade de Histerectomia Total como Intervenção Salvadora**<br/>
 [![CERTIFADO](https://img.shields.io/badge/Certificado-1E90FF?style=flat&logo=open-badges&logoColor=white)](#) 
 [![Publicado](https://img.shields.io/badge/Publicado-27--08--2025-1E90FF?style=flat&logo=google-calendar&logoColor=white)](#)
